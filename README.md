@@ -8,6 +8,7 @@
   <a href="https://x.com/vikasfrontend"><img src="https://img.shields.io/badge/Follow-@vikasfrontend-black?style=for-the-badge&logo=x" alt="Follow on X"></a>
 </div>
 
+<br><br>
 A fast, 100% client-side **Text-to-Image & 2x Super-Resolution Studio** running locally in your browser via **ONNX Runtime Web (`WebGPU` / `WASM`)** with a total model footprint **under 500 MB**—zero backend servers, zero API keys, and full privacy.
 
 ## 🔗 Links
