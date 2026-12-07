@@ -1,8 +1,12 @@
 # 🎨 Tiny-SD WebGPU Studio (<500 MB)
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Hugging_Face_Spaces-emerald?style=for-the-badge)](https://huggingface.co/spaces/vikasghodke/tiny-sd-webgpu-demo)
-[![Model Weights](https://img.shields.io/badge/Model_Weights-vikasghodke%2Ftiny--sd--webgpu--500mb-blue?style=for-the-badge)](https://huggingface.co/vikasghodke/tiny-sd-webgpu-500mb)
-[![Follow on X](https://img.shields.io/badge/Follow-@vikasfrontend-black?style=for-the-badge&logo=x)](https://x.com/vikasfrontend)
+<div align="center">
+  <a href="https://huggingface.co/spaces/vikasghodke/tiny-sd-webgpu-demo"><img src="https://img.shields.io/badge/Live_Demo-Hugging_Face_Spaces-emerald?style=for-the-badge" alt="Live Demo"></a>
+  <br><br>
+  <a href="https://huggingface.co/vikasghodke/tiny-sd-webgpu-500mb"><img src="https://img.shields.io/badge/Model_Weights-vikasghodke%2Ftiny--sd--webgpu--500mb-blue?style=for-the-badge" alt="Model Weights"></a>
+  <br><br>
+  <a href="https://x.com/vikasfrontend"><img src="https://img.shields.io/badge/Follow-@vikasfrontend-black?style=for-the-badge&logo=x" alt="Follow on X"></a>
+</div>
 
 A fast, 100% client-side **Text-to-Image & 2x Super-Resolution Studio** running locally in your browser via **ONNX Runtime Web (`WebGPU` / `WASM`)** with a total model footprint **under 500 MB**—zero backend servers, zero API keys, and full privacy.
 
